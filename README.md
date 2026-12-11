@@ -11,7 +11,7 @@ respect `prefers-reduced-motion`.
 Open `index.html` in a browser, or upload the folder to any static host (Netlify, Vercel,
 GitHub Pages, cPanel, etc.).
 
-> Everyone has a story. Every story needs to be heard.
+> Everyone has a story. Every story deserves to be heard.
 
 ---
 

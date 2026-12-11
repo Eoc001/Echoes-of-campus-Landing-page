@@ -29,7 +29,7 @@
    ───────────────────────────────────────────────────────────── */
 
 const CONFIG = {
-  brandMessage: 'Everyone has a story. Every story needs to be heard.',
+  brandMessage: 'Everyone has a story. Every story deserves to be heard.',
 
   formspree: {
     contactEndpoint: 'https://formspree.io/f/xwlolggo',
